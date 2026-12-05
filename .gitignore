@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python cache and virtual environment
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Raw data files
+data/raw/*
+!data/raw/.gitkeep
+
+# dbt and Airflow files
+dbt/target/
+dbt/logs/
+airflow/logs/
+
+# System files
+.DS_Store
+Thumbs.db
