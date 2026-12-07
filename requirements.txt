@@ -2,4 +2,4 @@ pandas
 openpyxl
 matplotlib 
 jupyter 
-ipykernal 
+ipykernel 
