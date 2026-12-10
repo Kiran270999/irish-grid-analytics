@@ -1,0 +1,10 @@
+name: irish_grid
+version: "1.0.0"
+profile: irish_grid
+
+model-paths: ["models"]
+
+models:
+  irish_grid:
+    staging:
+      +materialized: view
