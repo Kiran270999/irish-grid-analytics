@@ -21,7 +21,8 @@ def to_snake_case(name):
 
 
 def read_file(path):
-    df = pd.read_excel(path, sheet_name="System Data", usecols="A:AL")
+    df = pd.read_excel(path, sheet_name="System Data")
+    df = df.loc[:, :"SNSP"]
     df.columns = [to_snake_case(c) for c in df.columns]
     df["source_file"] = path.name
     return df
