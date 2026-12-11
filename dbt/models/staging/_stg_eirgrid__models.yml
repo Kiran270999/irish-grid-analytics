@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_eirgrid__ireland
+    description: "Ireland's grid data every 15 minutes, with times converted to UTC."
+    columns:
+      - name: reading_ts_utc
+        description: "Start of the 15-minute period, in UTC."
+        data_tests:
+          - unique
+          - not_null
+      - name: gmt_offset
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+      - name: demand_mw
+        data_tests:
+          - not_null

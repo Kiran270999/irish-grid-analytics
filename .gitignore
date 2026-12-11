@@ -15,6 +15,7 @@ data/raw/*
 dbt/target/
 dbt/logs/
 airflow/logs/
+dbt/.user.yml
 
 # System files
 .DS_Store
