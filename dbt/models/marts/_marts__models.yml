@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: fct_grid_hourly
+    description: "Ireland's grid averaged per hour (UTC), with Irish local time for reporting."
+    columns:
+      - name: hour_utc
+        data_tests:
+          - unique
+          - not_null
+      - name: readings_in_hour
+        description: "Number of 15-minute readings averaged. Should always be 4."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [4]
