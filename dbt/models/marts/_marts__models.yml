@@ -14,3 +14,16 @@ models:
           - accepted_values:
               arguments:
                 values: [4]
+
+  - name: mart_green_hours
+    description: "Average renewable share (wind + solar) by month and hour of day, Irish local time."
+    columns:
+      - name: month
+        data_tests:
+          - not_null
+      - name: hour_of_day
+        data_tests:
+          - not_null
+      - name: avg_renewable_share
+        data_tests:
+          - not_null
