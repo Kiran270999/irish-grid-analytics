@@ -10,6 +10,7 @@ hourly as (
         date_trunc('hour', reading_ts_utc)   as hour_utc,
 
         avg(demand_mw)                       as demand_mw,
+        avg(generation_mw)                   as generation_mw,
         avg(wind_generation_mw)              as wind_generation_mw,
         avg(solar_generation_mw)             as solar_generation_mw,
         avg(ewic_interconnector_mw)          as ewic_interconnector_mw,
@@ -26,6 +27,7 @@ select
     hour_utc,
     hour_utc at time zone 'UTC' at time zone 'Europe/Dublin'   as hour_local,
     demand_mw,
+    generation_mw,
     wind_generation_mw,
     solar_generation_mw,
     ewic_interconnector_mw,

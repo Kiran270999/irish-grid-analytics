@@ -27,3 +27,11 @@ models:
       - name: avg_renewable_share
         data_tests:
           - not_null
+
+  - name: mart_wind_gap
+    description: "Hours grouped into wind-share bands, showing what fills the gap when wind is low. Imports = GB interconnectors only."
+    columns:
+      - name: wind_band_pct
+        data_tests:
+          - unique
+          - not_null
