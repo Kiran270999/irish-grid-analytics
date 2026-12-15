@@ -35,3 +35,11 @@ models:
         data_tests:
           - unique
           - not_null
+
+  - name: mart_monthly_trend
+    description: "Monthly energy totals (GWh) for demand, wind and solar, with renewable share."
+    columns:
+      - name: month_start
+        data_tests:
+          - unique
+          - not_null
