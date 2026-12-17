@@ -11,3 +11,5 @@ requests
 dbt-core~=1.12.0
 dbt-postgres
 python-dotenv[cli]
+xgboost
+holidays
