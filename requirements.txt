@@ -13,3 +13,4 @@ dbt-postgres
 python-dotenv[cli]
 xgboost
 holidays
+scikit-learn
